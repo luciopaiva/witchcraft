@@ -11,7 +11,9 @@
     "test:unit": "mocha 'test/**/*.js' --ignore 'test/integration/**' --recursive",
     "test:coverage": "c8 -r lcov -r text mocha 'test/**/*.js' --ignore 'test/integration/**' --recursive",
     "test:integration": "npm run build && mocha test/integration/integration.js --timeout 30000",
-    "test": "npm run test:unit && npm run test:integration"
+    "test": "npm run test:unit && npm run test:integration",
+    "dev": "extension dev chrome-extension",
+    "build:extension": "extension build chrome-extension --browser=chrome --zip"
   },
   "repository": {
     "type": "git",
@@ -27,6 +29,7 @@
   "homepage": "https://github.com/luciopaiva/witchcraft#readme",
   "devDependencies": {
     "c8": "^10.1.3",
+    "extension": "^4.5.0",
     "mocha": "^11.7.2",
     "nyc": "^17.1.0",
     "puppeteer": "^24.17.1",
