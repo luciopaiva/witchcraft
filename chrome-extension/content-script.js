@@ -1,2 +1,1 @@
-
-chrome.runtime.sendMessage(location);
+chrome.runtime.sendMessage({ href: location.href });
