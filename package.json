@@ -13,7 +13,11 @@
     "test:integration": "npm run build && mocha test/integration/integration.js --timeout 30000",
     "test": "npm run test:unit && npm run test:integration",
     "dev": "extension dev chrome-extension",
-    "build:extension": "extension build chrome-extension --browser=chrome --zip"
+    "dev:firefox": "extension dev chrome-extension --browser=firefox",
+    "dev:edge": "extension dev chrome-extension --browser=edge",
+    "build:chrome": "extension build chrome-extension --browser=chrome --zip",
+    "build:firefox": "extension build chrome-extension --browser=firefox --zip",
+    "build:edge": "extension build chrome-extension --browser=edge --zip"
   },
   "repository": {
     "type": "git",
@@ -29,7 +33,7 @@
   "homepage": "https://github.com/luciopaiva/witchcraft#readme",
   "devDependencies": {
     "c8": "^10.1.3",
-    "extension": "^4.5.0",
+    "extension": "^4.6.0",
     "mocha": "^11.7.2",
     "nyc": "^17.1.0",
     "puppeteer": "^24.17.1",
