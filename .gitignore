@@ -3,3 +3,6 @@ node_modules/
 coverage/
 credentials.json
 dist/
+
+# Extension.js local session state
+.extension-js

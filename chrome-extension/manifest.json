@@ -1,6 +1,11 @@
 {
   "name": "Witchcraft: JS/CSS injector",
   "short_name": "Witchcraft",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "witchcraft@luciopaiva.github.io"
+    }
+  },
   "manifest_version": 3,
   "version": "3.2.0",
   "description": "Witchcraft loads custom Javascript and CSS directly from a folder in your file system. Think GreaseMonkey for developers.",
